@@ -40,6 +40,15 @@
       filter_xr: "VRChat / XR",
       filter_desktop: "Desktop / OS",
       filter_ai: "AI / MCP",
+      badge_new_booth: "New · BOOTH 配布中",
+      vrcam_desc:
+        "VRChat 改変用のアバター・衣装・髪型・ツール・テクスチャ（ZIP / .unitypackage / フォルダ）を Windows 上で一括管理できるアプリ。BOOTH 連携と公式 VPM による Unity Editor 連携を備えています。",
+      vrcam_f1: "手元の配布ファイルと BOOTH 商品ページ・サムネイルを紐付けて整理",
+      vrcam_f2: "タグ・メモ・ショップ別分類に加え、BOOTH 以外の自作アセットにも対応",
+      vrcam_f3: "公式 VPM パッケージ連携で Unity へワンクリック導入＆導入済みアセットを可視化",
+      vrcam_btn_booth: "BOOTH で見る ↗",
+      vrcam_btn_vpm: "Unity VPM ↗",
+      vrcam_btn_rel: "更新履歴 ↗",
       badge_private: "Private Repository",
       sat_desc:
         "地図上で範囲を指定し、Google Earth Engine 経由で Sentinel-2 や Landsat の光学衛星画像を PC へ取得・保存できる日本語デスクトップアプリです。",
@@ -70,10 +79,11 @@
       empty_tools: "選択したカテゴリに該当する公開ツール・フォークはありません。",
       booth_desc:
         "2月の満月「スノームーン」に由来する BOOTH ショップ。星空や花をモチーフにした繊細なアクセサリーから無骨な無機質系アイテム（Modular Avatar / PhysBone・複数アバター対応）まで、VRChat 向け 3D アイテムやツールを頒布しています。",
-      booth_item_1: "✦ 星結び｜宵星のしずく",
-      booth_item_2: "✦ ニキシー管 / ヒューズ管イヤリング",
-      booth_item_3: "✦ 季節のアクセサリー小物",
-      booth_item_4: "✦ SteamAC Lite などのツール",
+      booth_item_1: "✦ VRC Asset Manager",
+      booth_item_2: "✦ ポンモバ｜モバイル対応自動化",
+      booth_item_3: "✦ 月女神＜アルテミス＞の星涙",
+      booth_item_4: "✦ 星結び｜宵星のしずく",
+      booth_item_5: "✦ NIXIE BONBON / ヒューズ管イヤリング",
       booth_cta: "Snow Moon Works（BOOTH）を見る ↗",
       activity_heading: "技術スタックと開発アクティビティ",
       activity_caption:
@@ -121,6 +131,15 @@
       filter_xr: "VRChat / XR",
       filter_desktop: "Desktop / OS",
       filter_ai: "AI / MCP",
+      badge_new_booth: "New · Available on BOOTH",
+      vrcam_desc:
+        "A Windows desktop app for organizing VRChat avatars, outfits, hairstyles, tools, and textures (ZIP / .unitypackage / folders), complete with BOOTH metadata sync and an official Unity VPM bridge.",
+      vrcam_f1: "Link local asset archives with BOOTH product pages and thumbnails",
+      vrcam_f2: "Organize with tags, notes, and shop categories—including custom assets",
+      vrcam_f3: "One-click Unity imports and an Installed Assets tab via the official VPM bridge",
+      vrcam_btn_booth: "View on BOOTH ↗",
+      vrcam_btn_vpm: "Unity VPM ↗",
+      vrcam_btn_rel: "Releases ↗",
       badge_private: "Private Repository",
       sat_desc:
         "A Japanese-language desktop app for selecting an area on a map and downloading Sentinel-2 and Landsat optical satellite imagery through Google Earth Engine.",
@@ -151,10 +170,11 @@
       empty_tools: "No public tools match the selected category.",
       booth_desc:
         "A BOOTH shop named after February's full moon (\"Snow Moon\"), offering VRChat 3D accessories—from delicate starry and floral pieces to inorganic mechanical designs (Modular Avatar & PhysBone ready)—alongside practical tools.",
-      booth_item_1: "✦ Hoshimusubi Starlight Series",
-      booth_item_2: "✦ Nixie & Fuse Tube Earrings",
-      booth_item_3: "✦ Seasonal Accessories",
-      booth_item_4: "✦ Utility Tools incl. SteamAC Lite",
+      booth_item_1: "✦ VRC Asset Manager",
+      booth_item_2: "✦ PonMoba · World Mobile Automation",
+      booth_item_3: "✦ Artemis' Starlight Tears",
+      booth_item_4: "✦ Hoshimusubi Starlight Series",
+      booth_item_5: "✦ NIXIE BONBON & Fuse Tube Earrings",
       booth_cta: "Visit Snow Moon Works on BOOTH ↗",
       activity_heading: "Stack & Activity",
       activity_caption:
@@ -348,6 +368,20 @@
     } catch (_) {
       // Fallback numbers remain visible if API rate-limited or offline
     }
+
+    // Sync yearly contributions from the daily auto-updated activity card SVG
+    try {
+      const svgResp = await fetch(
+        "https://raw.githubusercontent.com/r-fallingstar/r-fallingstar/main/assets/activity-card-ja-light.svg"
+      );
+      if (!svgResp.ok) return;
+      const svgText = await svgResp.text();
+      const match = svgText.match(/font-size="30"[^>]*>(\d+)</);
+      const contribEl = document.getElementById("metric-contribs");
+      if (match && contribEl) {
+        contribEl.textContent = match[1];
+      }
+    } catch (_) {}
   }
 
   function initStarfield() {
