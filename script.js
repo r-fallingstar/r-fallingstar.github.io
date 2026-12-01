@@ -15,7 +15,7 @@
       nav_support: "支援",
       hero_greeting: "こんにちは、R です 🌠",
       hero_bio:
-        "宇宙・衛星画像、Unity / VRChat、AI ツールに関心があります。気になった技術を調べながら、個人開発や実用ツールの試作、VRChat 向け 3D アイテムの制作・配布を行っています。",
+        "宇宙・衛星画像、Unity / VRChat、車載・組込み OS、AI ツールに関心があります。気になった技術を調べながら、個人開発や実用ツールの試作、VRChat 向け 3D アイテムの制作・配布を行っています。",
       hero_cta_works: "制作物を見る ↓",
       hero_cta_booth: "BOOTH を見る ↗",
       metric_contribs: "年間コントリビューション",
@@ -26,10 +26,13 @@
       focus_1_title: "宇宙・衛星画像",
       focus_1_desc:
         "宇宙技術や衛星データから見える地球の姿を追いかけ、光学衛星画像の取得や解析を助けるツールを制作しています。",
-      focus_2_title: "Unity・VRChat",
+      focus_2_title: "Unity・VRChat / 3D",
       focus_2_desc:
-        "バーチャル空間でのものづくりや 3D アクセサリー制作、ワールド運営・Quest 周辺環境を支えるツールに取り組んでいます。",
-      focus_3_title: "AI ツール",
+        "バーチャル空間でのものづくりや 3D アクセサリー制作、アセット管理・ワールド運営・Quest 周辺ツールに取り組んでいます。",
+      focus_auto_title: "車載・組込み・OS",
+      focus_auto_desc:
+        "C++20 / Linux の車載ナビ基盤や Apple Silicon 向け軽量 VM、クロスプラットフォームのシステムツールを開発しています。",
+      focus_3_title: "AI・MCP ツール",
       focus_3_desc:
         "開発や日常作業を支える AI・MCP サーバーを活用し、無理なく長く使える実用的なワークフローを模索しています。",
       works_heading: "主な制作物",
@@ -38,6 +41,7 @@
       filter_all: "すべて",
       filter_space: "宇宙・GIS",
       filter_xr: "VRChat / XR",
+      filter_auto: "車載・組込み",
       filter_desktop: "Desktop / OS",
       filter_ai: "AI / MCP",
       badge_new_booth: "v1.2.0 · BOOTH 配布中",
@@ -113,7 +117,7 @@
       nav_support: "Support",
       hero_greeting: "Hi, I'm R 🌠",
       hero_bio:
-        "Interested in space, satellite imagery, Unity / VRChat, and AI tools. I explore emerging tech while building personal projects, practical utilities, and 3D accessories for VRChat.",
+        "Interested in space, satellite imagery, Unity / VRChat, automotive & embedded systems, and AI tools. I explore emerging tech while building personal projects, practical utilities, and 3D accessories for VRChat.",
       hero_cta_works: "Explore Works ↓",
       hero_cta_booth: "Visit BOOTH ↗",
       metric_contribs: "Yearly Contributions",
@@ -124,9 +128,12 @@
       focus_1_title: "Space & Satellite Imagery",
       focus_1_desc:
         "Exploring Earth observation and space technology while building desktop tools that make optical satellite data easier to fetch and analyze.",
-      focus_2_title: "Unity & VRChat",
+      focus_2_title: "Unity & VRChat / 3D",
       focus_2_desc:
-        "Creating virtual spaces, 3D avatar accessories, and practical helper utilities for VRChat world creators and Quest setups.",
+        "Creating virtual spaces, 3D avatar accessories, asset managers, and practical helper utilities for VRChat worlds and Quest setups.",
+      focus_auto_title: "Automotive & Systems",
+      focus_auto_desc:
+        "Building C++20 / Linux automotive infotainment retrofits, lightweight macOS VMs, and cross-platform desktop system utilities.",
       focus_3_title: "AI & MCP Tools",
       focus_3_desc:
         "Integrating AI assistants and MCP servers into everyday workflows with a focus on lightweight, dependable tooling.",
@@ -136,6 +143,7 @@
       filter_all: "All",
       filter_space: "Space / GIS",
       filter_xr: "VRChat / XR",
+      filter_auto: "Automotive / Embedded",
       filter_desktop: "Desktop / OS",
       filter_ai: "AI / MCP",
       badge_new_booth: "v1.2.0 · Available on BOOTH",

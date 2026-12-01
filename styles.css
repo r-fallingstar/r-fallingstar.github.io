@@ -28,6 +28,9 @@
   --accent-lav: #9A74DF;
   --accent-rose: #EC7BB6;
   --accent-sky: #789DF0;
+  --accent-mint: #6EB8A0;
+  --pill-mint-bg: #EDF8F4;
+  --pill-mint-bd: #C5E8DC;
   --accent-grad: linear-gradient(135deg, #9A74DF 0%, #EC7BB6 62%, #F6A4C8 100%);
   --accent-soft: linear-gradient(135deg, rgba(154, 116, 223, 0.14), rgba(236, 123, 182, 0.16));
   --spotlight: rgba(236, 123, 182, 0.16);
@@ -63,6 +66,9 @@ html[data-theme="dark"] {
   --accent-lav: #C69FF8;
   --accent-rose: #F89AC8;
   --accent-sky: #8EB6FF;
+  --accent-mint: #84D4BA;
+  --pill-mint-bg: rgba(28, 48, 44, 0.92);
+  --pill-mint-bd: #3C6C61;
   --accent-grad: linear-gradient(135deg, #B88CF4 0%, #F28DC0 62%, #F9B2D3 100%);
   --accent-soft: linear-gradient(135deg, rgba(198, 159, 248, 0.16), rgba(248, 154, 200, 0.15));
   --spotlight: rgba(198, 159, 248, 0.16);
@@ -744,7 +750,7 @@ html.no-reveal .marquee-track {
 
 .focus-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -774,6 +780,10 @@ html.no-reveal .marquee-track {
 
 .focus-card.tone-sky {
   border-top-color: var(--accent-sky);
+}
+
+.focus-card.tone-mint {
+  border-top-color: var(--accent-mint);
 }
 
 .focus-top {
@@ -807,6 +817,11 @@ html.no-reveal .marquee-track {
 .focus-card.tone-sky .focus-icon {
   background: var(--pill-peri-bg);
   border-color: var(--pill-peri-bd);
+}
+
+.focus-card.tone-mint .focus-icon {
+  background: var(--pill-mint-bg);
+  border-color: var(--pill-mint-bd);
 }
 
 .focus-icon svg {
